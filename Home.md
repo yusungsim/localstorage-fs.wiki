@@ -4,11 +4,12 @@ API Overview for `localstorage-fs`
 Features
 ---
 
-### Saving any JS object in browser localStorage, thus recoverable even after the browser shuts down.
+### Persistently store any JS object in browser localStorage.
 
 Modern browsers support [localStorage API](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage),
 a set of key-associated data store that persists even after the browser shutdown.
 This library utilizes the localStorage API to persistently store any JS object and load it later.
+Thus, the stored objects can be recovered after the browser shutdown.
   
 ### Organizing stored data in terms of files and directory.
 
@@ -27,7 +28,9 @@ For the initial access to the file system, the library provides API function to 
 Usage
 ---
 
-### [[File system pointer|fs-pointer]] : High-level functions to access the localStorage file system
+### [[File system pointer|fs-pointer]]
+
+**High-level functions** to access the localStorage file system
 
 > This is the recommended way to use the localstorage-fs library.
 
@@ -38,7 +41,9 @@ Usage
   Then use the provided functions to access the files, subdirectories, modify or delete them,
   and get the pointer to the files, subdirectories, or the parent directory.
 
-### [[Local storage file system|localstorage-fs]] : Low-level functions for organized access to the local storage
+### [[Local storage file system|localstorage-fs]]
+
+**Low-level functions** for organized access to the local storage
 
 * `localstorage-fs.js` provides _index-based low-level functions_ to access the localStorage file system.
 * Provides functions to load/store the file array from the localStorage.
