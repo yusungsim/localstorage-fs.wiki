@@ -65,7 +65,7 @@ Functions
 [`write_file`](https://github.com/yusungsim/localstorage-fs/wiki/write_file)
 : Store the file object at the index.
 
-[`write_file_data`](https://github.com/yusungsim/localstorage-fs/wiki/write_file_data]
+[`write_file_data`](https://github.com/yusungsim/localstorage-fs/wiki/write_file_data)
 : Change content data of the file object at the index.
 
 [`write_directory`](https://github.com/yusungsim/localstorage-fs/wiki/write_directory)
