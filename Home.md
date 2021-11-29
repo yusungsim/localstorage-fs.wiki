@@ -38,7 +38,7 @@ Usage
   Then use the provided functions to access the files, subdirectories, modify or delete them,
   and get the pointer to the files, subdirectories, or the parent directory.
 
-### [[Local storage file system|local-storage]] : Low-level functions for organized access to the local storage
+### [[Local storage file system|localstorage-fs]] : Low-level functions for organized access to the local storage
 
 * `localstorage-fs.js` provides _index-based low-level functions_ to access the localStorage file system.
 * Provides functions to load/store the file array from the localStorage.
