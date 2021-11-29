@@ -11,6 +11,9 @@ None
 
 Returns
 ---
+
+**boolean**
+
 `true`, if localStorage entry exists and correctly initialized with root directory.
 
 `false` otherwise.
