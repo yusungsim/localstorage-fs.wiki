@@ -1,4 +1,4 @@
-API Overview for localStorage-fs
+API Overview for `localstorage-fs`
 ====
 
 Features
@@ -27,7 +27,9 @@ For the initial access to the file system, the library provides API function to 
 Usage
 ---
 
-### Recommended method: Use high-level functions in `fs-pointer.js`
+### [[File system pointer|fs-pointer]] : High-level functions to access the localStorage file system
+
+> This is the recommended way to use the localstorage-fs library.
 
 * `fs-pointer.js` provides a safe wrappers for `localstorage-fs.js`.
 * An access to a file or a directory is represented as _a pointer object_.
@@ -36,7 +38,7 @@ Usage
   Then use the provided functions to access the files, subdirectories, modify or delete them,
   and get the pointer to the files, subdirectories, or the parent directory.
 
-### Low-level access: `localstorage-fs.js`
+### [[Local storage file system|local-storage]] : Low-level functions for organized access to the local storage
 
 * `localstorage-fs.js` provides _index-based low-level functions_ to access the localStorage file system.
 * Provides functions to load/store the file array from the localStorage.
