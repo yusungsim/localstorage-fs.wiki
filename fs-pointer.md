@@ -23,7 +23,7 @@ Constants
 Functions
 ----
 
-[`check_fs`](../check_fs) : Check if a localStorage entry for the file system exists and correctly initialized with a root directory.
+[`check_fs`](../wiki/check_fs) : Check if a localStorage entry for the file system exists and correctly initialized with a root directory.
 
 [[init_fs]] : Initialize the file system, by adding localStorage entry and a root directory.
 
