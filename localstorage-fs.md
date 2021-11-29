@@ -1,16 +1,10 @@
-`fs-pointer.js`
+`localstorage-fs.js`
 ===
 
 Overview
 ---
 
-Provides a High-level functions to access the localStorage file system, a safe wrappers for `localstorage-fs.js`.
-
-* An access to a file or a directory is represented as _a pointer object_.
-  It points to a single file or directory, and provides access/modifier functions with respect to the file or the directory.
-* Use `get_root_pointer()` to get the initial pointer to the root directory.
-  Then use the provided functions to access the files, subdirectories, modify or delete them,
-  and get the pointer to the files, subdirectories, or the parent directory.
+Provide low-level functions for direct access to the local storage file system.
 
 
 Constants
