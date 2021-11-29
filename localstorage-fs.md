@@ -28,6 +28,8 @@ Object Descriptions
 
 [[Directory Object|dir-object]]
 
+[[Error Object|error-object]]
+
 Functions
 ----
 
