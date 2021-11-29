@@ -20,6 +20,14 @@ Constants
 
 `AlreadyExistError` : Error object indicates that a file or a directory indicated by a given argument already exists.
 
+
+Object Descriptions
+----
+
+[[File Object|file-object]]
+
+[[Directory Object|dir-object]]
+
 Functions
 ----
 
