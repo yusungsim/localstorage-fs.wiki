@@ -13,6 +13,10 @@ None
 Returns
 ----
 
-Array of objects that corresponds to the file and directory in corresponding indices.
+**Array of objects** that corresponds to the file and directory in corresponding indices.
+
+
+Note
+----
 
 Refer to [[new_file]] and [[new_directory]] for the file objects and the directory objects.
