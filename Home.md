@@ -31,7 +31,7 @@ Usage
 
 > This is the recommended way to use the localstorage-fs library.
 
-* `fs-pointer.js` provides a safe wrappers for `localstorage-fs.js`.
+* `fs-pointer.js` provides a _safe wrappers_ for `localstorage-fs.js`.
 * An access to a file or a directory is represented as _a pointer object_.
   It points to a single file or directory, and provides access/modifier functions with respect to the file or the directory.
 * Use `get_root_pointer()` to get the initial pointer to the root directory.
