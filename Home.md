@@ -24,9 +24,22 @@ modify the content of the file, and remove a file or a subdirectory.
 For the initial access to the file system, the library provides API function to return the root directory.
 
 
-
 Usage
 ---
+
+The module `fs-pointer` is exported as default upon import. Programmer can use all exported function in `fs-pointer` by import.
+
+```js
+// import the module with `require` statement
+const fsp = require("@systemop/localstorage-fs");
+
+// every exports in `fs-pointer` module are available.
+let root = fsp.get_root_pointer();
+let files = fsp.get_file_list(root)
+```
+
+Modules
+----
 
 ### [[File system pointer|fs-pointer]]
 
