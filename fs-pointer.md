@@ -6,6 +6,14 @@ Overview
 
 Provide high-level safe wrappers for access to the local storage file system.
 
+Object Descriptions
+----
+
+[[file-pointer]]
+
+[[dir-pointer]]
+
+`Error Pointer` : Pointer Object indicates a erroneous result. Only has a field `type : "error` and `msg` indicating the error message.
 
 Object Constructors
 ----
