@@ -1,6 +1,8 @@
 Function `read_directory`
 ===
 
+Return the directory object at the index.
+
 Parameter
 ----
 
