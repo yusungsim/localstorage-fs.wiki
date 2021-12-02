@@ -28,9 +28,6 @@ Functions
 [`get_root_pointer`](https://github.com/yusungsim/localstorage-fs/wiki/get_root_pointer)
 : Returns a pointer to the root directory.
 
-[`error_pointer`](https://github.com/yusungsim/localstorage-fs/wiki/error_pointer)
-: Returns a pointer the represents erroneous access.
-
 [`get_file_list`](https://github.com/yusungsim/localstorage-fs/wiki/get_file_list)
 : Returns an array of file objects reside under the directory given by the pointer.
 
