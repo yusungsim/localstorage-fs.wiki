@@ -1,4 +1,4 @@
-Function `add_file_to_pointer
+Function `add_file_to_pointer`
 ====
 
 Adds a file inside the directory given by the argument.
