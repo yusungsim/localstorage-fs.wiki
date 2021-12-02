@@ -9,11 +9,13 @@ Provide high-level safe wrappers for access to the local storage file system.
 Object Descriptions
 ----
 
-[[file-pointer]]
+[**File Pointer**](https://github.com/yusungsim/localstorage-fs/wiki/file-pointer)
+: Pointer object indicating a file.
 
-[[dir-pointer]]
+[**Directory Pointer**](https://github.com/yusungsim/localstorage-fs/wiki/dir-pointer)
+: Pointer object indicating a directory.
 
-`Error Pointer` : Pointer Object indicates a erroneous result. Only has a field `type : "error` and `msg` indicating the error message.
+**Error Pointer** : Pointer object indicates a erroneous result. Only has a field `type : "error` and `msg` indicating the error message.
 
 Object Constructors
 ----
