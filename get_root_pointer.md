@@ -1,9 +1,7 @@
 Function `get_root_pointer`
 ===
 
-Returns the pointer to the root directory.
-
-Additionally initializes the file system if not correctly initialized.
+Returns the pointer to the root directory. Additionally initializes the file system if not correctly initialized.
 
 Parameter
 ---
