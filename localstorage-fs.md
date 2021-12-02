@@ -24,9 +24,14 @@ Constants
 Object Descriptions
 ----
 
-[[File Object|file-object]]
+[**File Object**](https://github.com/yusungsim/localstorage-fs/wiki/file-object)
+: An object indicating a file.
 
-[[Directory Object|dir-object]]
+[**Directory Object**](https://github.com/yusungsim/localstorage-fs/wiki/dir-object)
+: An object indicating a directory.
+
+**Error Object** : An object indicating an file system access error.
+* It has only one field, `type` which value is `"error"`.
 
 Functions
 ----
