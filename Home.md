@@ -38,6 +38,8 @@ let root = fsp.get_root_pointer();
 let files = fsp.get_file_list(root)
 ```
 
+Refer to API documentations in the 'Modules' section for detailed explanation.
+
 Modules
 ----
 
